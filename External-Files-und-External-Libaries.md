@@ -1,4 +1,4 @@
-# Liberys and External Files
+# Liberies and External Files
 
 In Interitus gibt es verschiedene Externe Libarys (nicht Java) diese werden benötigt
 um z.B. Programme auf den Arduino zu brennen

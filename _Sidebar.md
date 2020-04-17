@@ -3,14 +3,8 @@
 ## Für Anwender
 <details><summary>Der erste Start</summary>
 
-* [[The Application Framework]]  
-* [[The Life-Cycle]]  
-* [[Modules Overview]]  
-* [[Starter Classes and Configuration]]  
-* [[Querying]]  
-* [[Logging]]  
-* [[Threading]]  
-* [[Interfacing With Platform-Specific Code]]
+* [[Im Aufbau]]  
+
 
 </details>
 

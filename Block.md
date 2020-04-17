@@ -6,5 +6,5 @@ Beim erstellen des Blocks erstellt er sich eine Instance der [[BlockUpdate]] Kla
 
 Der Block ist Teil der [[VisibleObjects]] und damit erbt er die Methoden von [[VisibleObjects]].
 
-Auf die Löschung eines Block wird hier gesondert eingegangen
+Auf die Löschung eines Block wird hier [[Löschen eines Blocks]] gesondert eingegangen
 

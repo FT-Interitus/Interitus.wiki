@@ -25,7 +25,7 @@
 
 <details><summary>Der grobe Aufbau</summary>
 
-* [[Libs]]  
+* [[External Files und External Libaries]]  
 * [[The Life-Cycle]]  
 * [[Modules Overview]]  
 * [[Starter Classes and Configuration]]  

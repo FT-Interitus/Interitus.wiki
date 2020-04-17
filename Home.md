@@ -1,1 +1,1 @@
-Welcome to the Interitus wiki!
+Interitus ist noch nicht mal beta

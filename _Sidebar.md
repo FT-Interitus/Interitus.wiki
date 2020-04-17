@@ -14,12 +14,6 @@
 
 </details>
 
-<details><summary>A Simple Game</summary>
-
-* [[A Simple Game]]  
-* [[Extending the Simple Game]]
-
-</details>
 
 ## Für Entwickler
 

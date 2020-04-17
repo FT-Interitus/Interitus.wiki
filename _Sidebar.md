@@ -13,7 +13,8 @@
 
 <details><summary>Der grobe Aufbau</summary>
 
-* [[Im Aufbau]]  
+* [[External Files und External Libaries]]
+* [[Libaries]]
 
 
 </details>

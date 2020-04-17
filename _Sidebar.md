@@ -51,8 +51,10 @@
 
  <details><summary>utils</summary>
  </details>
-* [[ThreadManager]]
-* [[ProgrammingSpace]]
+
+ * [[ThreadManager]]
+
+ * [[ProgrammingSpace]]
 
 </details>
 

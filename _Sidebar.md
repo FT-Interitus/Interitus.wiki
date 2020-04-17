@@ -32,6 +32,7 @@
 
  <details><summary>input</summary>
 
+* [[Check]]
 * [[Button]] 
 * [[IntegerAuswahl]]
 * [[Switch]]

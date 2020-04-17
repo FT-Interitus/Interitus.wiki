@@ -55,9 +55,4 @@
 
 </details>
 
-<details><summary>Komplexe Programm Abläufe</summary>
 
-* [[Im Aufbau]]  
-
-
-</details>

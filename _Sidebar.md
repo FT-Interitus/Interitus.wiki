@@ -3,8 +3,11 @@
 ## Für Anwender
 <details><summary>Der erste Start</summary>
 
+***
+
 * [[Im Aufbau]]  
 
+***
 
 </details>
 
@@ -13,15 +16,18 @@
 
 <details><summary>Der grobe Aufbau</summary>
 
+***
+
 * [[External Files und External Libaries]]
 * [[Libaries]]
 
+***
 
 </details>
 
 <details><summary>Java Struktur</summary>
 
-
+***
 
 <details><summary>[[Block]]</summary>
 
@@ -52,21 +58,28 @@
  </details>
 
  <details><summary>[[utils]]</summary>
- </details>
 
+ </details>
  * [[ThreadManager]]
 
  * [[ProgrammingSpace]]
 
  * [[Welcome]]
 
+***
+
 </details>
 
+
+
 <details><summary>Komplexe Programm Abläufe</summary>
+
+***
 
 * [[Löschen eines Blocks]]
 * [[Lifecycle eines Blocks]]
 
+***
 
 </details>
 

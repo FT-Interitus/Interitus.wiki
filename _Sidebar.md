@@ -64,6 +64,7 @@
 <details><summary>Komplexe Programm Abläufe</summary>
 
 * [[Löschen eines Blocks]]
+* [[Lifecycle eines Blocks]]
 
 
 </details>

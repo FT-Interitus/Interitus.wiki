@@ -80,6 +80,7 @@
 
 * [[Löschen eines Blocks]]
 * [[Lifecycle eines Blocks]]
+* [[Block Nachbarn]]
 
 ***
 

@@ -19,7 +19,7 @@
 
 </details>
 
-<details><summary>Java Struktur</summary>
+<details><summary>[[Java Struktur]]</summary>
 
 
 

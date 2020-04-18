@@ -1,5 +1,7 @@
 # Inhalt
 
+# [[Home]]
+
 ## Für Anwender
 <details><summary>Der erste Start</summary>
 

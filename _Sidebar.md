@@ -22,16 +22,16 @@
 <details><summary>Java Struktur</summary>
 
 
- <details><summary>Block</summary>
+ <details><summary>[[Block]]</summary>
 
 * [[Block]]  
 * [[BlockUpdate]]  
  </details>
 
- <details><summary>data</summary>
+ <details><summary>[[data]]</summary>
  </details>
 
- <details><summary>input</summary>
+ <details><summary>[[input]]</summary>
 
 * [[Check]]
 * [[Button]] 
@@ -41,16 +41,16 @@
 
  </details>
 
- <details><summary>loading</summary>
+ <details><summary>[[loading]]</summary>
  </details>
 
- <details><summary>roboconnection</summary>
+ <details><summary>[[roboconnection]]</summary>
  </details>
 
- <details><summary>UI</summary>
+ <details><summary>[[UI]]</summary>
  </details>
 
- <details><summary>utils</summary>
+ <details><summary>[[utils]]</summary>
  </details>
 
  * [[ThreadManager]]

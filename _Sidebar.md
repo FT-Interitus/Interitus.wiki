@@ -63,8 +63,7 @@
 
 <details><summary>Komplexe Programm Abläufe</summary>
 
-* [[External Files und External Libaries]]
-* [[Libaries]]
+* [[Löschen eines Blocks]]
 
 
 </details>

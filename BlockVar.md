@@ -6,4 +6,5 @@ Darüberhinaus gibt es auch noch verschiedenste globale Status Variablen die fü
 Als Beispiel:
 
 Wird gerade ein Block verschoben oder
-Bei welchem Block hat der Nutzer mit dem zeihen der Wire angefangen?
+
+Bei welchem Block hat der Nutzer mit dem ziehen der Wire angefangen?

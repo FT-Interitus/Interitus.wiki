@@ -88,3 +88,16 @@
 </details>
 
 
+<details><summary>Plugins</summary>
+
+***
+
+* [[Aufbau]]
+* [[LErstellen]]
+* [[FAQ]]
+
+***
+
+</details>
+
+

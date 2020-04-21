@@ -43,6 +43,7 @@
  <details><summary>[[input]]</summary>
 
 * [[Check]]
+* [[Popup]]
 * [[Button]] 
 * [[IntegerAuswahl]]
 * [[Switch]]

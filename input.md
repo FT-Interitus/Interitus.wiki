@@ -3,7 +3,7 @@
 Hier werden zusätliche UI-Elemente verarbeitet, die außerhalb von Popup-Windows oder sonstigen erscheinen.
 
 * [[Button]]
-* [[PopupMenue]]
+* [[Popup]]
 * [[Switch]]
 * [[IntegerAuswahl]]
 * [[TextField]]

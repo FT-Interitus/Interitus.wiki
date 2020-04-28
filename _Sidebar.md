@@ -102,3 +102,16 @@
 </details>
 
 
+<details><summary>Geräte</summary>
+
+***
+
+* [[ID-System]]
+* [[Eigenes Gerät registrieren]]
+* [[FAQ]]
+
+***
+
+</details>
+
+

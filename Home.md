@@ -1,4 +1,4 @@
-We are working on a English Wiki but now you have to use a translator
+We are working on an English Wiki but for now you have to use a translator.
 
 Interitus ist noch am Anfang der Entwicklung deswegen gibt es hier noch nicht so viel zu sehen.
 Wer trotzdem ein bisschen stöbern will kann das gernen tun!

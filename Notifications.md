@@ -1,5 +1,5 @@
-Interitus has his own Notification API to send Informations to the User
-And it can be used in every Position in the code
+Interitus has his own Notification API to send Informations to the User.
+It can be used in every Position in the code
 
 ## How to Create a Notification ##
 A Notification can only be displayed once per instance.

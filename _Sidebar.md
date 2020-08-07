@@ -96,6 +96,7 @@
 * [[Create]]
 * [[Erstellen]]
 * [[FAQ]]
+* [[Notifications]]
 
 ***
 

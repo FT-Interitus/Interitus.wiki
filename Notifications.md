@@ -1,4 +1,5 @@
-Interitus has his own Notification API to send Informations to the User.
+Interitus has its own Notification API to send Informations
+ to the user.
 It can be used in every Position in the code
 
 ## How to Create a Notification ##

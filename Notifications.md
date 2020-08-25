@@ -61,7 +61,7 @@ notification.close();
 
 Tipp:
 
-Every Parameter will return the Notification itselfs that allows you for example to do this:
+Every Parameter will return the Notification itself that allows you for example to do this:
 
 ```java
 Notification notification = new Notification(Texture icon, String title, String Message).setCloseable(false).setProgressbarvalue(0);

@@ -2,18 +2,6 @@
 
 # [[Home]]
 
-## Für Anwender
-<details><summary>Der erste Start</summary>
-
-***
-
-* [[Im Aufbau]]  
-
-***
-
-</details>
-
-
 ## Für Entwickler
 
 <details><summary>Der grobe Aufbau</summary>
